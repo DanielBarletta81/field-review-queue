@@ -1,39 +1,14 @@
-# Forge Hello World
+# Field Review Queue — Estuarine QA/QC & Scientific Data Provenance
 
-This project contains a Forge app written in Javascript that displays `Hello World!` in a Jira issue panel. 
+> **Codegeist 2026 Submission (Specialized Industries — Runs on Atlassian)**
 
-See [developer.atlassian.com/platform/forge/](https://developer.atlassian.com/platform/forge) for documentation and tutorials explaining Forge.
+### One-Click Judge Installation (Jira + Confluence)
+**[Install Field Review Queue on Your Atlassian Test Site](https://developer.atlassian.com/console/install/5c9350fe-49e4-4adf-8255-783094662b13?signature=AYABeHBXP89lI39k1g071OdeptwAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucB%2BJ71sixHiBRwIg59Rjj6ZgAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDLzYasPHK9GsfU7oYQIBEIA71UR0VqbzrVLWJbyNFdjRPxt3tH4b5WgwEFY5vo7olbQpuy2xZNp3qhpA%2Fafl3zZn5iIrDrR9Ecubao0AB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgHZYMZW2ZYPW7d4uPMsyoXtAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMHUWRs160uB7zerBpAgEQgDusJz3%2F2N7QDw27F5JO1LbOhPQDuLEQ2R3vnafPwM4CtL8ZSJ9B6Bhy4GyzGEGN6RrJgu2ZGz7Dps%2BxJwAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAaBngUPBXXboyY53Gel3XWwAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAy45IrG5pUdGNWuodICARCAO3pYLsP08CmSOsvYs%2BFxMPdIZUdyDM3Bq6Za%2FbbHqYut106B80aYPOUgH1dBXG31CeFC2gGALUzXQtwfAgAAAAAMAAAQAAAAAAAAAAAAAAAAACdD4P8JLOeZH2GeyIDIHVD%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADLWJSJSDjDkLT%2F0wkHH929088A4%2BdTNJdiOioJ6lxTF34PffQhpoIXvox6rp4ypm3zMlMYiHFEn%2F%2ByksOHfckKhSbk%3D&product=confluence&product=jira)**
 
-## Requirements
+---
 
-See [Set up Forge](https://developer.atlassian.com/platform/forge/set-up-forge/) for instructions to get set up.
-
-## Quick start
-
-- Modify your app frontend by editing the `src/frontend/index.jsx` file.
-
-- Modify your app backend by editing the `src/resolvers/index.js` file to define resolver functions. See [Forge resolvers](https://developer.atlassian.com/platform/forge/runtime-reference/custom-ui-resolver/) for documentation on resolver functions.
-
-- Build and deploy your app by running:
-```
-forge deploy
-```
-
-- Install your app in an Atlassian site by running:
-```
-forge install
-```
-
-- Develop your app by running `forge tunnel` to proxy invocations locally:
-```
-forge tunnel
-```
-
-### Notes
-- Use the `forge deploy` command when you want to persist code changes.
-- Use the `forge install` command when you want to install the app on a new site.
-- Once the app is installed on a site, the site picks up the new app changes you deploy without needing to rerun the install command.
-
-## Support
-
-See [Get help](https://developer.atlassian.com/platform/forge/get-help/) for how to get help and provide feedback.
+## Quick Judge Walkthrough (3 Minutes)
+1. **Optional Confluence SOP:** Create a Confluence page titled `Estuarine QA/QC SOP — Hypoxia, Salinity & Units Verification` with keywords `hypoxia`, `salinity`, and `units` (or skip—the app degrades gracefully).
+2. **Jira Issue Review:** Create a Jira issue titled `Conimicut Point Hypoxia Anomaly (2.1 mg/L DO)`, open **Field Review Queue** under the Apps/Forge icon, log a lab drift check (`0.06`), and commit a disposition (`A`, `J`, `R`, or `H`) to see the append-only audit log, synced `[Estuarine QA/QC]` comment, and `qa-*` label.
+3. **Visual Queue & Export:** Open **Estuarine QA/QC Queue** in the project sidebar to inspect Q4 baseline range bars and click **Download CSV** or **Download JSON**.
+4. **Rovo Agent:** Open **Ask Rovo → Estuary QA Analyst** and ask: `Which Narragansett Bay readings are blocking the Q4 dataset release?`
